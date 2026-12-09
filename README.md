@@ -46,22 +46,28 @@ Rather than simply listing technologies, this portfolio documents the business p
 
 ---
 
+
 ## Professional Projects
 
-The following case studies represent projects developed in a corporate environment at AMEV | Repor Atacadista, including individual and collaborative contributions.
+The following case studies document my professional experience developing enterprise applications, data integration services, automated workflows and software delivery solutions.
+
+Each case study presents the business context, technical architecture, individual contributions, technology stack and documented results.
 
 | Project | Description | Main Technologies |
 | :--- | :--- | :--- |
-| **01. Repor Track** | Enterprise logistics and delivery tracking platform integrated with an ERP system. | Node.js, TypeScript, React, .NET |
-| **02. Repor Track Mobile** | Android application for delivery operations, proof of delivery and offline synchronization. | Flutter, Dart, REST APIs |
-| **03. Corporate Data Integration** | Integration services and automated data pipelines connecting Oracle and PostgreSQL. | C#, .NET, SQL, PL/SQL |
-| **04. Supplier Portal** | Collaborative development of supplier management, financial information and OTIF indicators. | Angular, Node.js, PostgreSQL |
-| **05. Portal AMEV** | Enterprise management platform covering commercial, logistics and operational processes. | Node.js, Express, Oracle |
-| **06. Bank Reconciliation Automation** | Automated bank reconciliation and ERP interaction. | Python, PyAutoGUI, pywinauto |
-| **07. Logistics Analytics** | Operational dashboards for warehouse performance and logistics monitoring. | Python, Dash, Plotly, Oracle |
-| **08. DevOps & CI/CD** | Automated build, deployment and software delivery workflows. | Docker, GitHub Actions, Linux |
+| **[01. Repor Track](professional-projects/repor-track/README.md)** | Enterprise logistics, delivery tracking and ERP integration platform. | Node.js, TypeScript, React, C# .NET, Oracle, PostgreSQL |
+| **[02. Repor Track Mobile](professional-projects/repor-track-mobile/README.md)** | Production mobile application for delivery management, proof of delivery, route tracking and offline synchronization. | Flutter, Dart, REST APIs |
+| **[03. Corporate Data Integration](professional-projects/corporate-data-integration/README.md)** | Enterprise integration services and automated ETL/ELT pipelines connecting Oracle and PostgreSQL. | C# .NET, Oracle, PostgreSQL, SQL, PL/SQL |
+| **[04. Supplier Portal](professional-projects/supplier-portal/README.md)** | Collaborative supplier management platform featuring financial information, purchase orders and OTIF indicators. | Angular, TypeScript, Node.js, PostgreSQL |
+| **[05. Portal AMEV](professional-projects/portal-amev/README.md)** | Enterprise management platform with 130+ REST API endpoints, approximately 30 screens and six corporate modules. | Node.js, Express, JavaScript, Oracle, PL/SQL |
+| **[06. Bank Reconciliation Automation](professional-projects/bank-reconciliation/README.md)** | Financial process automation using Python and RPA, reducing execution time by approximately 75% or more. | Python, PyAutoGUI, pywinauto, Loguru |
+| **[07. Logistics Analytics](professional-projects/logistics-analytics/README.md)** | Operational analytics dashboards with automated data processing and five-minute refresh intervals. | Python, Pandas, Dash, Plotly, Oracle |
+| **[08. DevOps & CI/CD](professional-projects/devops-cicd/README.md)** | Automated software delivery workflows, containerization, database migrations and controlled deployments. | GitHub Actions, Docker, Linux, Git, PostgreSQL |
 
-Detailed technical documentation is being organized for each project.
+> All professional case studies describe real enterprise projects. Proprietary source code, confidential business information and internal infrastructure details are not publicly disclosed.
+
+---
+
 
 ---
 
